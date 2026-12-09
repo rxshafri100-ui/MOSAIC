@@ -1,0 +1,12 @@
+
+{
+  "name": "MOSAIC - Emergency Communication",
+  "short_name": "MOSAIC",
+  "description": "Multimodal Offline Emergency Communication",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#263b68",
+  "orientation": "portrait"
+}

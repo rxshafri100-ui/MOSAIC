@@ -1,0 +1,22 @@
+:root{font-family:Arial,sans-serif;color:#202431;background:#f4f6fa}
+*{box-sizing:border-box}body{margin:0;padding:24px}
+main{max-width:760px;margin:auto;background:#fff;border-radius:20px;padding:24px;box-shadow:0 8px 30px #1c274018}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{margin:0;color:#263b68;font-size:28px} .sub{color:#60697b;margin:8px 0 22px}
+.tag{background:#eaf0ff;color:#263b68;border-radius:30px;padding:7px 12px;font-size:12px}
+label{display:block;font-weight:700;margin:18px 0 8px}
+select,input{width:100%;padding:12px;border:1px solid #cbd2df;border-radius:10px;font-size:16px;background:white}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+button{border:1px solid #d4d9e4;background:#fff;border-radius:13px;padding:15px;font-size:15px;cursor:pointer;text-align:left}
+button:focus,button.selected{outline:3px solid #b9c9ff;border-color:#526fca;background:#f1f5ff}
+button .emoji{font-size:25px;display:block;margin-bottom:7px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.actions button{background:#263b68;color:#fff;border:0;text-align:center}
+.actions button.secondary{background:#eef1f7;color:#263044}
+#message{min-height:110px;white-space:pre-wrap;background:#f5f7fb;border:1px solid #dce1eb;padding:14px;border-radius:12px;line-height:1.5}
+.note{font-size:13px;color:#626b7b;line-height:1.5;margin-top:18px}
+.status{margin-top:12px;color:#245d42;font-weight:700;min-height:22px}
+.locationBox{margin-top:18px;padding:14px;border:1px solid #dce1eb;border-radius:12px;background:#f8faff}.locationBox p{margin:7px 0;color:#626b7b;font-size:13px;line-height:1.45}.locationBox button{background:#eef1f7;color:#263044;text-align:center;width:100%}
+.discreet main{background:#f8f8f8}.discreet h1{font-size:20px;color:#555}.discreet .sub,.discreet #helpIntro{display:none}
+.discreet .tag{background:#eee;color:#555}
+@media(max-width:520px){body{padding:10px}main{padding:17px}.grid{grid-template-columns:1fr}h1{font-size:23px}}

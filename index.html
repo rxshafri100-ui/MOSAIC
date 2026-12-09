@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#263b68">
+<meta name="description" content="MOSAIC - Multimodal Offline Emergency Communication">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+
+<title>MOSAIC – Emergency Communication</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main>
+
+<header>
+<h1 id="appTitle">MOSAIC</h1>
+<span class="tag">STUDENT DEMO</span>
+</header>
+
+<p class="sub">
+A simple emergency communication application.
+Choose the type of help you need.
+</p>
+
+<label for="language">Message Language</label>
+
+<select id="language">
+<option value="en">English</option>
+<option value="ta">தமிழ்</option>
+</select>
+
+<label>What kind of help do you need?</label>
+
+<div class="grid" id="categories">
+
+<button type="button" data-kind="safety">
+🛡️ Safety Help
+</button>
+
+<button type="button" data-kind="medical">
+➕ Medical Help
+</button>
+
+<button type="button" data-kind="transport">
+🚌 Transport Help
+</button>
+
+<button type="button" data-kind="other">
+🆘 Other Emergency
+</button>
+
+</div>
+
+<label for="detail">Optional Detail</label>
+
+<select id="detail">
+<option value="">Choose a detail</option>
+<option value="following">Someone may be following me</option>
+<option value="unwell">I feel unwell</option>
+<option value="stranded">I am stranded</option>
+</select>
+
+<label for="phone">Trusted Contact Phone Number</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="Enter phone number"
+autocomplete="tel"
+>
+
+<section class="locationBox">
+
+<label for="getLocation">My Current Location</label>
+
+<button type="button" id="getLocation">
+📍 Get My Location
+</button>
+
+<p id="locationStatus" aria-live="polite">
+Location is optional. Allow location permission to continue.
+</p>
+
+</section>
+
+<label>Message Preview</label>
+
+<div id="message" aria-live="polite">
+Select an emergency category to prepare a message.
+</div>
+
+<div class="actions">
+
+<button type="button" id="generate">
+Generate Message
+</button>
+
+<button type="button" id="copy" class="secondary">
+Copy Message
+</button>
+
+<button type="button" id="sms" class="secondary">
+Open SMS
+</button>
+
+<button type="button" id="discreet" class="secondary">
+Discreet Display: Off
+</button>
+
+</div>
+
+<div id="status" class="status" aria-live="polite"></div>
+
+<p class="note">
+<b>Important:</b>
+This is an educational prototype.
+Open SMS opens your messaging application.
+Review the message and press Send yourself.
+SMS requires cellular signal and an active SMS service.
+Mobile internet is not required.
+This application does not send messages automatically.
+In India, call 112 for immediate emergencies.
+</p>
+
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>
+
